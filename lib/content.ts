@@ -12,7 +12,7 @@ export const SITE = {
   phone2: "",
   phone2Name: "",
   phone2Href: "tel:+40756069681",
-  email: "contact@caminulempathy.ro",
+  email: "caminulempathy@gmail.com",
   email2: "caminulempathy@gmail.com",
   whatsapp: "https://wa.me/40756069681",
   since: 2019,
